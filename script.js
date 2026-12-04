@@ -1,6 +1,6 @@
 
 // LINK PROTOTYPE FIGMA
-const PROTOTYPE_URL = "https://www.figma.com/proto/6RC3QjKSIeQAbO9WrDbEEB/Prototype-Project-Technopreneurship?node-id=3-2&p=f&t=6EqiQB3VGDt5Wzed-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2&show-proto-sidebar=1";
+const PROTOTYPE_URL = "https://www.figma.com/proto/6RC3QjKSIeQAbO9WrDbEEB/Prototype-Project-Technopreneurship?node-id=3-58&t=Bbq88npiNLbfAknz-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A46&show-proto-sidebar=1";
 
 // LINK GOOGLE FORM
 // Ganti dengan link Google Form kelompok kalian.
